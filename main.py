@@ -8,13 +8,13 @@ ResultFile = "result.csv"
 
 
 def main():
-    variant = int(input())
+    variant = int(input("ВВедите номер варианта:"))
 
     diameter, fmin, fmax = DataReader(InputFile).read(variant)
     frequencies, rcs = RCSCalculator(diameter).calculate(fmin, fmax)
 
     data = [
-        {"N": n, "frequency": f,  "RCS": sigma}
+        {"N": n, "frequency": f, "RCS": sigma}
         for n, (f, sigma) in enumerate(zip(frequencies, rcs), start=1)
     ]
 

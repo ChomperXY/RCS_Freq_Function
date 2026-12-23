@@ -7,6 +7,6 @@ class DocumentWriter:
         self.name = name
 
     def write_file(self):
-        with open(self.name, 'w', newline='') as file:
-            writer = DictWriter(file, ['N', 'frequency', 'RCS'])
+        with open(self.name, "w", newline="") as file:
+            writer = DictWriter(file, ["N", "frequency", "RCS"])
             writer.writerows(self.data)

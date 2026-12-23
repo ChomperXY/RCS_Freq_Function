@@ -1,5 +1,6 @@
 import matplotlib.pyplot as plt
 
+
 class Plotter:
 
     def plot(self, frequencies, rcs):
